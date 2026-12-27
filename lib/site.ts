@@ -29,9 +29,9 @@ export type LoanType = (typeof LOAN_TYPES)[number];
 export const isDev = process.env.NODE_ENV !== "production";
 
 export type Review = {
-  name?: string;
+  name: string;
   loan?: LoanType;
-  text?: string;
+  text: string;
   /** Add a photo only with the customer's written permission, e.g. "/images/reviews/asha.jpg" */
   photo?: StaticImageData;
 };
