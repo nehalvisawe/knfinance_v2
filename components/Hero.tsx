@@ -3,7 +3,7 @@ import { SERVICES, site } from "@/lib/site";
 import { EnquiryForm } from "./EnquiryForm";
 import { CONTAINER, Icon } from "./ui";
 
-const POINTS = [`${SERVICES.length} loan products`, "One short enquiry", "CIBIL guidance"];
+const POINTS = [`${SERVICES.length + '+'} loan products`, "One short enquiry", "CIBIL guidance"];
 
 export function Hero() {
   return (

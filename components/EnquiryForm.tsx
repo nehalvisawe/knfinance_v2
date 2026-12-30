@@ -59,6 +59,9 @@ export function EnquiryForm() {
           </p>
         ) : (
           <form onSubmit={submit} className="space-y-4">
+            <div>
+              <h2 className="text-gold text-bold text-2xl text-center"> Get 100% free Loan Guidance Here!</h2>
+            </div>
             <label className="block text-sm text-mist">
               Your name
               <input name="name" required minLength={2} maxLength={80} autoComplete="name" className={FIELD} />

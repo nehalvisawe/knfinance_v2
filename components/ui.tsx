@@ -26,7 +26,7 @@ export function Logo() {
   return (
     <span className="text-2xl tracking-tight">
       <span className={`bg-clip-text font-black text-transparent ${GRADIENT}`}>K&amp;N</span>
-      <span className="ml-1.5 font-light">Finance</span>
+      <span className="ml-1.5 font-light">Finance Servcies</span>
     </span>
   );
 }

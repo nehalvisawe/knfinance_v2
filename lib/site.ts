@@ -49,7 +49,7 @@ export type Credential = {
 
 
 export const site = {
-  businessName: "K&N Financial Services",
+  businessName: "K&N Finance Services",
   // TODO: replace with the client's real details. Empty values are hidden on the live site.
   phone: "7798013968", // e.g. "+919800000000"
   email: "knfinanceservices@gmail.com", // e.g. "hello@example.com"
@@ -63,18 +63,25 @@ export const site = {
   founder: {
     name: "Nikhil",
     role: "Founder, K&N Financial Services",
-    bio: "Nikhil, the founder of K&N Financial Services, brings over 3.5 years of professional experience in home loan advisory and sales. His previous experience with HDFC Sales Pvt. Ltd. has helped him develop industry knowledge and a customer-focused approach to financial services.",
+    bio: "Nikhil, the founder of K&N Financial Services, brings over 3.5 years of professional experience in home loan advisory and sales.",
     photo: profile, // e.g. "/images/founder.jpg". Leave empty until a real photo is supplied.
     facts: [
       { value: "3.5+ years", label: "in home loan advisory and sales" },
-      { value: "HDFC Sales Pvt. Ltd.", label: "previous experience" },
     ],
   },
   heroPhoto: "", // e.g. "/images/hero.jpg"
   /** Add banks only after the client confirms the relationship. Example: { name: "HDFC Bank", logo: "/partners/hdfc.svg" } */
   partners: [
-    {name: "HDFC",logo: hdfc },
-    {name: "SBI", logp: sbi}
+    {name: "HDFC", },
+    {name: "SBI",},
+    {name: "ICICI Bank",},
+    {name: "Axis Bank"},
+    {name: "Bank of Maharashtra"},
+    {name: "Union Bank of India"},
+    {name: "Bajaj Finserv"},
+    {name: "Tata Capital"},
+    {name: "PNB Housing"}
+
   ] as Partner[],
   /** Titles as supplied by the client. Add issuer, year and a scan once the documents are available. */
   credentials: [
